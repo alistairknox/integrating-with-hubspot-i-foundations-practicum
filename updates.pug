@@ -1,0 +1,19 @@
+doctype html 
+html
+  head  
+        title= Ranking 
+        link(rel='stylesheet', href='/stylesheets/style.css')
+    body
+      h1 Ranking 
+      form(action='/update-cobj', method='POST')
+        P
+            label Name 
+            Input(type='text', name='Person Name')
+        P
+            label Hair 
+            Input(type='text', name='Hair')  
+        P
+            label Charisma 
+            Input(type='text', name='Charisma')
+        button(type='submit') Submit
+    a(href="/") Return to homepage 
