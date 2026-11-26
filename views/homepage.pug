@@ -1,0 +1,21 @@
+doctype html
+html
+  head
+    title=Ranking
+    link(rel='stylesheet', href='/stylesheets/style.css')
+    body
+       a(href="/update-cobj") Add to this table
+       h1 Ranking
+       table 
+         thead
+           tr
+             th Name
+             th Hair
+             th Charisma
+         tbody
+           each contact in records
+             tr
+               td #{contact.properties.name}
+               td #{contact.properties.hair}
+               td #{contact.properties.charisma}
+            
